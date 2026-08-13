@@ -696,7 +696,7 @@ pub struct MasternodeList {
     /// Collateral transaction hash
     pub txhash: String,
     /// Collateral output index
-    pub outidx: i8,
+    pub outidx: u32,
     /// Masternode public key
     pub pubkey: String,
     /// Masternode status
